@@ -1,3 +1,10 @@
+/*
+    *
+   * * 
+  * * *
+ * * * *
+* * * * *
+*/
 public class Pattern07_Full_Pyramid {
     public static void main(String[] args) {
 

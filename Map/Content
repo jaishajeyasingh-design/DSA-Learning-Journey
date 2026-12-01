@@ -1,4 +1,5 @@
-Map->key:value
+Map->Interface is present in util ackage
+Map-> key:value
 Key->Unique values->Duplicated
 HashMap->Un-ordered
 LinkedHashMap->Insertion order
@@ -16,3 +17,9 @@ Methods:
     map.clear()//Delete all values
     map.isEmpty()
     map.size()
+Since map is interface we cant create an object for map directly we 
+need to utilize any one of implementation classes of Map
+implementation classes:
+        HashMap
+        TreeMap
+        LinkedHashMap
