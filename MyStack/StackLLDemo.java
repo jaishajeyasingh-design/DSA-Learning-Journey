@@ -1,3 +1,5 @@
+package MyStack;
+
 public class StackLLDemo {
     public static void main(String[] args) {
         // Demo code for Stack implemented with Linked List
@@ -13,7 +15,7 @@ public class StackLLDemo {
         System.out.println(s.contains(30));
     }
 }
-public class Node{
+class Node{
     int data;
     Node next;
     Node(int data){

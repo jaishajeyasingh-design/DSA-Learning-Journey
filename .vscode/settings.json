@@ -1,4 +1,27 @@
 {
     "java.debug.settings.onBuildFailureProceed": true,
-    "editor.cursorStyle": "line"
+    "editor.cursorStyle": "line",
+    "sqltools.connections": [
+        {
+            "mysqlOptions": {
+                "authProtocol": "default",
+                "enableSsl": "Disabled"
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 3306,
+            "driver": "MySQL",
+            "name": "MySQL Practice",
+            "username": "root",
+            "database": "mysql"
+        }
+    ],
+    "python-envs.pythonProjects": [
+        {
+            "path": "stack",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        }
+    ]
 }
